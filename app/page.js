@@ -1,5 +1,5 @@
-const WHATSAPP = "https://wa.me/573205343137?text=Hola%20KASA%20Tradici%C3%B3n%2C%20quiero%20pedir%20un%20caf%C3%A9%20de%20250g.";
 const INSTAGRAM = "https://instagram.com/kasacafe";
+const WHATSAPP = "https://wa.me/573118684691?text=Hola%20KASA%20Tradici%C3%B3n%2C%20quiero%20pedir%20un%20caf%C3%A9%20de%20250g.";
 
 export default function Home() {
   return (
